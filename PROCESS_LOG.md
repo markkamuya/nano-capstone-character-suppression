@@ -96,9 +96,10 @@ First-choice suppression produced a strong dose-response pattern while random
 removal remained nearly flat. From baseline to full suppression, the
 recognizable-word rate fell from 0.613 to 0.105 and Jensen-Shannon distance from
 held-out text rose from 0.334 to 0.784. Vocabulary diversity rose from 0.682 to
-0.848, but that increase accompanied a collapse in recognizable words. The
-repetition hypothesis was not supported: repeated four-character sequences
-became less common rather than more common.
+0.848, but that increase accompanied a collapse in recognizable words.
+Repeated four-character sequences fell from 18.7% at baseline to 3.7% at
+50% first-choice blocking, as the proposal predicted. Repetition fell to 1.9%
+at 100%, so the pilot's increase at that rate did not recur.
 
 ### Limitation and decision
 

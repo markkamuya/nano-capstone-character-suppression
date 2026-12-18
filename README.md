@@ -38,8 +38,8 @@ word rank-frequency structure across 200 generated samples.
   0.334 to 0.784.
 - Found that diversity increased while recognizable words collapsed, showing
   that more varied output did not mean better language.
-- Found no support for the predicted increase in repetition; repeated
-  four-character sequences instead became less common.
+- Found less repetition at 50% first-choice blocking, as predicted in the
+  proposal. The pilot's increase at 100% did not recur in the final run.
 
 The main limitation is that the baseline model already produces noisy, only
 partly recognizable English. The findings therefore describe this corpus,

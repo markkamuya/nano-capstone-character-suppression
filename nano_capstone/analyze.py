@@ -262,8 +262,26 @@ def write_findings(
             "patterns away from the held-out book. Diversity therefore increased",
             "without a corresponding improvement in language quality.",
             "",
-            "The repetition hypothesis was not supported: targeted suppression",
-            "reduced repeated four-character sequences instead of increasing them.",
+        ]
+    )
+    baseline_repetition = float(baseline["ngram_repetition_mean"])
+    moderate = by_key.get(("suppress_top", 0.5))
+    if moderate is not None:
+        moderate_repetition = float(moderate["ngram_repetition_mean"])
+        lines.append("At 50% first-choice blocking, repeated four-character sequences made up")
+        lines.append(f"{moderate_repetition:.1%} of all four-character sequences, "
+                     f"compared with {baseline_repetition:.1%} at baseline.")
+        if moderate_repetition < baseline_repetition:
+            lines.append("This supports the proposal's prediction of less repetition at moderate blocking.")
+        else:
+            lines.append("This does not support the proposal's prediction of less repetition at moderate blocking.")
+
+    full_repetition = float(full["ngram_repetition_mean"])
+    lines.append(f"At 100% first-choice blocking, the share of repeated sequences was {full_repetition:.1%}.")
+    if full_repetition <= baseline_repetition:
+        lines.append("The increase seen at 100% in the pilot did not recur.")
+    lines.extend(
+        [
             "The distributional-divergence and targeted-effect hypotheses were",
             "supported descriptively across all nonzero rates.",
             "",

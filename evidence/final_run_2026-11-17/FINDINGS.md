@@ -25,8 +25,11 @@ while sharply reducing recognizable words and moving character
 patterns away from the held-out book. Diversity therefore increased
 without a corresponding improvement in language quality.
 
-The repetition hypothesis was not supported: targeted suppression
-reduced repeated four-character sequences instead of increasing them.
+At 50% first-choice blocking, repeated four-character sequences made up
+3.7% of all four-character sequences, compared with 18.7% at baseline.
+This supports the proposal's prediction of less repetition at moderate blocking.
+At 100% first-choice blocking, the share of repeated sequences was 1.9%.
+The increase seen at 100% in the pilot did not recur.
 The distributional-divergence and targeted-effect hypotheses were
 supported descriptively across all nonzero rates.
 
